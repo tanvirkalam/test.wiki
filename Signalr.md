@@ -1,3 +1,3 @@
 https://github.com/venkatbaggu/signalrdatabasenotifications.git
 
-file:///D:/GitHub/SignalrChat/SignalrChat/index.html
+https://stackoverflow.com/questions/19910943/signalr-negotiate-404
