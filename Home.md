@@ -16,3 +16,6 @@ https://github.com/aspnet/IISIntegration/issues/105
 https://github.com/RobertDyball/A2SPA
 
 https://www.codeproject.com/Articles/1181665/SPA-using-ASP-Net-Core-plus-Angular-part-9 --
+
+
+https://jsfiddle.net/cyril123/b39sny10/ --  d3 layout partition
